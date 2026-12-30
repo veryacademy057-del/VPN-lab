@@ -4,7 +4,7 @@ Hands-on VPN lab using OpenVPN: fundamentals, server setup, PKI, client configur
 
 ---
 
-> 📺 **Channel YouTube:** [Very Research — @veryresearch](https://www.youtube.com/@veryresearch) · 💻 **GitHub:** [veryacademy057-del](https://github.com/veryacademy057-del)
+> 📺 **Channel YouTube:** [Very Research — @veryresearch](https://www.youtube.com/@veryresearch) · 💻 **GitHub:** [veryvea](https://github.com/veryvea)
 
 ## 📖 Tentang
 
@@ -50,7 +50,7 @@ VPN-lab/
 ## 🔗 Tautan
 
 - ▶️ YouTube: https://www.youtube.com/@veryresearch
-- 💻 GitHub: https://github.com/veryacademy057-del
+- 💻 GitHub: https://github.com/veryvea
 
 ## 📝 Lisensi
 
